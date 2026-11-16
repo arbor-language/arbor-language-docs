@@ -1,0 +1,21 @@
+from cli import cliargs, parse
+
+@cliargs
+class CliArgs {
+    name = parse(
+        string,
+        key=("-n", "--name"),
+        nargs=1,
+        default="",
+        help="Pass a name to greet."
+    );
+}
+
+
+fun main(args: list[string]) -> void {
+    const cli_args = CliArgs(args);
+    switch (name := cli_args.name) {
+        case "" => write("Hello, world!"),
+        else => write(term'hello {name}'),
+    };
+}
