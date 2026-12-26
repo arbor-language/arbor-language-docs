@@ -3,7 +3,7 @@ site:
   description: The Arbor language design, reference, and tooling documentation.
   url: https://arbor-lang.dev/
 content:
-  site_root: site-neon
+  site_root: site/
   include:
     - src: images/logo.jpg
       as: assets/img/logo.jpg
